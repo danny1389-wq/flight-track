@@ -28,6 +28,6 @@ SGN->SYD 2027-10-22..2027-10-28: 7 itineraries
 SGN->SYD 2027-10-29..2027-11-04: 7 itineraries
 SGN->SYD 2027-11-05..2027-11-11: 7 itineraries
 SGN->SYD 2027-11-12..2027-11-18: 7 itineraries
-SGN->SYD 2027-11-19..2027-11-25: 3 itineraries
+SGN->SYD 2027-11-19..2027-11-25: 5 itineraries
 SGN->SYD 2027-11-26..2027-11-30: 0 itineraries
-32 requests. 107 outbound and 101 return dates with a price this run. 199 trips priced, 0 at or under A$500.
+32 requests. 107 outbound and 103 return dates with a price this run. 203 trips priced, 0 at or under A$500.
