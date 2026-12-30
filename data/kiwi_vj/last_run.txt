@@ -5,7 +5,7 @@ SYD->SGN 2027-08-22..2027-08-28: 7 itineraries
 SYD->SGN 2027-08-29..2027-09-04: 7 itineraries
 SYD->SGN 2027-09-05..2027-09-11: 7 itineraries
 SYD->SGN 2027-09-12..2027-09-18: 7 itineraries
-SYD->SGN 2027-09-19..2027-09-25: 9 itineraries
+SYD->SGN 2027-09-19..2027-09-25: 10 itineraries
 SYD->SGN 2027-09-26..2027-10-02: 7 itineraries
 SYD->SGN 2027-10-03..2027-10-09: 7 itineraries
 SYD->SGN 2027-10-10..2027-10-16: 7 itineraries
@@ -28,6 +28,6 @@ SGN->SYD 2027-10-22..2027-10-28: 7 itineraries
 SGN->SYD 2027-10-29..2027-11-04: 7 itineraries
 SGN->SYD 2027-11-05..2027-11-11: 7 itineraries
 SGN->SYD 2027-11-12..2027-11-18: 7 itineraries
-SGN->SYD 2027-11-19..2027-11-25: 6 itineraries
+SGN->SYD 2027-11-19..2027-11-25: 7 itineraries
 SGN->SYD 2027-11-26..2027-11-30: 0 itineraries
-32 requests. 107 outbound and 104 return dates with a price this run. 205 trips priced, 0 at or under A$500.
+32 requests. 107 outbound and 105 return dates with a price this run. 207 trips priced, 0 at or under A$500.
